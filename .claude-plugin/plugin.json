@@ -1,6 +1,6 @@
 {
   "name": "dbcli-agent",
-  "version": "12.2.1",
+  "version": "12.2.2",
   "description": "Database CLI skill and command reference for AI agents.",
   "author": {
     "name": "Carl Lee",

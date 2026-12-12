@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "version": "12.2.2",
+  "package": "@carllee1983/dbcli",
+  "evidenceKind": "release-candidate-handoff",
+  "baseCommit": "cf81f6250e519d5921ec662fd83913bac5997246",
+  "sourcePullRequest": "https://github.com/CarlLee1983/dbcli/pull/275",
+  "baseCI": "https://github.com/CarlLee1983/dbcli/actions/runs/48980900540",
+  "intendedTag": "v12.2.2",
+  "observationsAtPreparation": {
+    "candidateChanges": "Six version manifests declare 12.2.2. The changelog records the mongodb 7.10.0 security upgrade and transitive dev-dependency advisory fixes from #275. #274 (actions/setup-node 7.2.0 in release.yml) is also in the candidate and does not change the package.",
+    "humanReview": "Pending",
+    "publication": "Pending"
+  }
+}

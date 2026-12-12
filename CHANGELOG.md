@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [12.2.2] - 2026-12-12
+
+### Security
+
+- 將 MongoDB Node.js driver 由 7.2.0 升級至 7.10.0，修補 SRV 驗證可能把資料庫流量導向預期網域之外（GHSA-qmhq-mh7j-xr7c）、逾時可能洩漏其他使用者的資料庫回應（GHSA-77w5-j825-v4qm），以及 OIDC ENVIRONMENT 繞過 ALLOWED_HOSTS（GHSA-c5cf-gf4q-92vj）。
+- 更新開發與測試工具鏈的間接依賴（cross-spawn 7.1.2、minimatch 11.0.12、ws 8.23.2），修補其安全公告；依賴稽核例外清單維持為空。
+
 ## [12.2.1] - 2026-11-26
 
 ### Fixed
